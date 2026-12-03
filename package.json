@@ -1,0 +1,14 @@
+{
+  "name": "corazon-centro-citas",
+  "version": "1.0.0",
+  "description": "Corazón - Centro de citas médicas (Node.js + Express + EJS)",
+  "main": "./index.js",
+  "scripts": {
+    "start": "node ./index.js",
+    "dev": "node --watch ./index.js"
+  },
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.19.2"
+  }
+}
